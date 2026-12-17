@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">GiladSec מגן סייבר</string>
+    <string name="service_notifications_label">GiladSec סריקת התראות בזמן אמת</string>
+    <string name="service_calls_label">GiladSec הגנת שיחות וחייגן</string>
+</resources>
